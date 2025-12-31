@@ -1,0 +1,4 @@
+Login Credentials (Test Only):
+Username: harshini123
+Password: mystrongpassword
+This is only an example for encryption practice.
